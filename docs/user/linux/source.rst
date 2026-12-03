@@ -60,6 +60,20 @@ Other distributions, e.g. RPM-based, will not be able use the myriadrf/drivers P
 
 .. _SoapySDR would have to be built from source: https://github.com/pothosware/SoapySDR
 
+openSUSE
+========
+
+.. code-block:: bash
+
+   #install core library and build dependencies
+   sudo zypper install git gcc-c++ make cmake sqlite3-devel
+
+   #install hardware support dependencies
+   sudo zypper install libi2c0-devel libusb-1_0-devel
+
+   #install graphics dependencies
+   sudo zypper install wxWidgets-3_2-devel freeglut-devel
+
 Building Lime Suite
 *******************
 
