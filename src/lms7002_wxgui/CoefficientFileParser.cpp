@@ -43,7 +43,8 @@ bool Parser::IsDigit(char c)
 // ***************************************************************
 int Parser::getValue(FILE *fp, float *v)
 {
-	char c, c1, str[256];
+	int c, c1;
+	char str[256];
 	int i, opencomments;
 
 	/* Skip blanks, tabs and new lines */
